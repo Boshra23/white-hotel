@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lnag="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Boka/ White Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>White Hotel</h1>
+        <nav>
+            <button class="menu-btn" onclick="toggleMenu()">
+                =Meny
+            </button>
+            <div id="menu">
+                <a href="index.html">Hem</a>
+                <a href="boka.html">Boka</a>
+                <a href="hitta.html">Hitta</a>
+                <a href="kontakta.html">Kontakta</a>
+                <a href="matsedel.html">Matsedel</a>
+
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h2>Boka rum</h2>
+        <form>
+            <label>Namn</label>
+            <input type="text" required>
+            <label>E-post</label>
+            <input type="email" required>
+            <label>Ankomstdatum</label>
+            <input typr="date>
+            <label>Avresedatum</label>
+            <input type=" date">
+            <label>Antal gäster</label>
+            <input typr="number" min="1" max="6>
+            <label>Rumstyp</label>
+            <select>
+                <option>Enkelrum</option>
+                <option>Dubbelrum</option>
+                <option>Familjerum</option>
+            </select>
+            <button type=" submit">
+            Skicka bokning
+            </button>
+        </form>
+    </main>
+    <footer>
+        <p>White Hotel
+            <br>
+            Agueligaten
+            <br>
+            012-14 34 56
+            <br>
+            info@whitehotel.se
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

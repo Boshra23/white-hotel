@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+header {
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    margin: top 20px;
+    border: none;
+}
+
+#menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: #23395d;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #23395d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    padding: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+select,
+button {
+    padding: 12px;
+    font: size 16px;
+}
+
+button {
+    background: #23395d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: #23395d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.menu-bth {
+    display: none;
+
+}
+
+@media(max-width:768px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+
+.menu-bth {
+    display: none;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+#menu.show {
+    display: flex;
+}
